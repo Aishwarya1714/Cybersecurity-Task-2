@@ -1,0 +1,51 @@
+PHISHING EMAIL SAMPLE — TASK 2
+================================
+
+Source: Gmail Spam Folder
+Received: 03 December 2026, 9:54 PM IST
+Sender: spoorthi2025[at]ajimmangalore[.]ac[.]in
+Recipient: [REDACTED]
+
+Subject: Urgent Notice | Private University : ALL SEMESTER STUDENTS KINDLY ENROLL : CORIZO x IIT BOMBAY-Endorsed Training & Internship + (Placement Support)
+
+EMAIL CONTENT — SANITIZED SUMMARY
+--------------------------------
+
+The email claims to offer an exclusive training and internship opportunity in collaboration with IIT Bombay (Mood Indigo).
+
+It claims associations with reputed companies, including IBM, Deloitte, KPMG, Amazon, Goldman Sachs, Microsoft, TCS, Infosys and Wipro.
+
+The recipient is encouraged to complete a pre-registration form.
+
+Urgency statements:
+- Act fast!
+- ONLY 11 SCHOLARSHIP SLOT LEFT!
+- REGISTER NOW
+
+Application link:
+hxxps://forms[.]gle/MdWHWLvU12RWFxXz7
+
+Training fees are applicable.
+
+The email promotes a three-month online program involving training, internship projects and placement assistance.
+
+AUTHENTICATION RESULTS
+----------------------
+SPF: PASS
+DKIM: PASS
+ARC: PASS
+DMARC: FAIL (reported by Gmail)
+
+OBSERVED INCONSISTENCIES
+------------------------
+- Sender domain differs from the promoted organizations.
+- HTML hyperlink destination differs from its title attribute.
+- Displayed contact email differs from the mailto destination.
+- Urgency and scarcity-based persuasion.
+- Unverified institutional collaboration claims.
+
+PRIVACY AND SAFETY NOTE
+-----------------------
+This is a sanitized summary, not a verbatim copy of the original email. Personal recipient information has been removed and links have been defanged for safety.
+
+The email is classified as suspicious. Malicious intent and link reputation have not been independently confirmed.

@@ -1,0 +1,99 @@
+Delivered-To: recipient@example.invalid
+Received: by 2002:a05:7412:101a:b0:239:7b8a:5a41 with SMTP id REDACTED;
+        Thu, 3 Dec 2026 08:24:20 -0800 (PST)
+X-Received: by 2002:a05:690e:1243:b0:67d:babd:b806 with SMTP id REDACTED;
+        Thu, 03 Dec 2026 08:24:20 -0800 (PST)
+ARC-Seal: i=2; a=rsa-sha256; t=1796315060; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=mZNSx0TQI4KDSzsMSoR+9lmVmL5U68T0Z4R05vZIYB6ap3S3ocu7QzGwyQTzNsHRuQ
+         rPN3XlYAMOYba3chwUcd8ija6QmyyovMv2Ch7XFUcAOzuO4CUf0GbIinQtgJsBdU14GT
+         gcdBaxNY3eDECmgILuH/7MnCt8YNl7X3vAnvl6Tuk8PPIbNDKK2DCLc53PnXEvsGo+CA
+         L6A7IjehZwQBCRjohH7/n+eYt/meHMl/S6rG81+CX62ql+u+vdmOeLTe074IsjvhGFCJ
+         kSDiJYqLcCBd2ysrF95hUgGpG/wcWw4go9y5Ht40LjtBOOtRNd1puoFP433x9LXxcT/x
+         LjYQ==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:sender:mime-version:dkim-signature;
+        bh=BlFoKz5ZDIq8VCBlq/bkJQ7lh3sHMux4BVe/C49NnuQ=;
+        fh=/riqUyWOEqkoKmolIznGYSqKkK8KSWyg5VivUHrm1LM=;
+        b=eIC2gltGUXhC93f3UaWTgwCd05yvuK7Od846dgwHpNV7oIGvZsq3YHCEEXJ2d7oUWI
+         nJhuGUZr3nA0z1dnExCohxB5pBERCVPgoxeFA3vzJJ6rvLy8kqNpJH1jHNCrmRLHScOa
+         ED+UMk5P2yW0gT4Ef8Wk6iU7dXZa+fi0vxk/XXdBvIijDqYhsXRICQtBczN0vD1tLWRH
+         ssftXQYTgBJu8RpKbT4aF9wdu9Z6Q9fc+RYwBmkob8BLZCX+8bMC9BF593q07kUkCiaX
+         mfTGlVHNkJavkOr2IJtx/gLn0NDDRuzv0EdX7SPq8us2QIKtTPPupQe9PADEeeKv812P
+         EHfA==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@ajimmangalore-ac-in.20260707.gappssmtp.com header.s=20260707 header.b="ClDN/LsU";
+       arc=pass (i=1);
+       spf=pass (google.com: domain of spoorthi2025@ajimmangalore.ac.in designates 209.85.220.65 as permitted sender) smtp.mailfrom=spoorthi2025@ajimmangalore.ac.in;
+       dara=pass header.i=@gmail.com
+Return-Path: <spoorthi2025@ajimmangalore.ac.in>
+Received: from mail-sor-f65.google.com (mail-sor-f65.google.com. [209.85.220.65])
+        by mx.google.com with SMTPS id REDACTED
+        for <recipient@example.invalid>
+        (Google Transport Security);
+        Thu, 03 Dec 2026 08:24:20 -0800 (PST)
+Received-SPF: pass (google.com: domain of spoorthi2025@ajimmangalore.ac.in designates 209.85.220.65 as permitted sender) client-ip=209.85.220.65;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@ajimmangalore-ac-in.20260707.gappssmtp.com header.s=20260707 header.b="ClDN/LsU";
+       arc=pass (i=1);
+       spf=pass (google.com: domain of spoorthi2025@ajimmangalore.ac.in designates 209.85.220.65 as permitted sender) smtp.mailfrom=spoorthi2025@ajimmangalore.ac.in;
+       dara=pass header.i=@gmail.com
+ARC-Seal: i=1; a=rsa-sha256; t=1796315060; cv=none;
+        d=google.com; s=arc-20260327;
+        b=Ww2BWDo6raKodJ53vN3w//ohtsryHkasMmR9aUs2z0vd001ULvBPAVYyVCpXn/XkJE
+         SNJKNll0NFUnAOLU656QMkGwarH+nh4DoU2FE1nsIHxxuhK1SDP+aPXkWWEKz6oetWxD
+         krTFkVhU117j6kvJ6afvFFz+zvfC3RpMkHBzuZLYAROjcVdcFY4UNuMsD6mtE+sTdSqr
+         nNJNFE1Ujq7/qroa+9DU69JsTjE03wOHjPlEXcItDkhHyc511ARlgvneRVruSjvMPyqq
+         J+Hz+YJHZosw/zJKN/CiFUZYPehhmTEiiQR+yTlMaZvpf4VHCnYQ6SEMN85g3i3B1DsR
+         mXNw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:sender:mime-version:dkim-signature;
+        bh=BlFoKz5ZDIq8VCBlq/bkJQ7lh3sHMux4BVe/C49NnuQ=;
+        fh=/riqUyWOEqkoKmolIznGYSqKkK8KSWyg5VivUHrm1LM=;
+        b=LVY95Ilto5gEhOMCnZzhU+eJeIUt3W0W4OyyEcMs0g++3tfRTG5QKkd4iQw6R/ofh6
+         Be956/peslW//v8bxEAI4g9R9Qr8UF3jjmLk2Fj9tSD2vk8qlO6ztIpUHQRQB4MwN2af
+         1CBQaf00DL6gmTQugUGF8SzEPOhQphRvKMNY4AufgMAxm8dZYFebFLE751htdQTX3BOj
+         7JNCHrt8TfKBs9lTDKY6su3dSDZZRwB9VbulqM90u7GHYRTb7eNaCxHMg2Ny3yn61k0J
+         GI/iRn5xurx3Na7Z3bpxLIZbxWdjn8JYwGfJhVEcgGzT4kjjcJ+P8ZDFN+1Xr9j9xeiv
+         ThMQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=ajimmangalore-ac-in.20260707.gappssmtp.com; s=20260707; t=1796315060; x=1796919860; dara=google.com;
+        h=content-type:to:subject:message-id:date:from:sender:mime-version
+         :from:to:cc:subject:date:message-id:reply-to:content-type;
+        bh=BlFoKz5ZDIq8VCBlq/bkJQ7lh3sHMux4BVe/C49NnuQ=;
+        b=ClDN/LsUga64nNG3lboI2IznpGqjKfKKYQXal3wsZhE7OFMPjttBfTh+I2+7OYgjX7
+         oKIAEdSLKClBdEtPlQm5Lagve6aCn6JE7oR3Pc1ndFf9Rsg4EShjGAbj6DUqKJ+VBDO5
+         XVeO2e+Ig6jmbF1C86V71MwT41y3mqfh7PLvSs0kRqELrMYyPiFqCZCFnm9xUXR1MoIM
+         KvSG6R0FnBnMLYtq3UAn7k0nwlgxvBDaQfjn4yDOCJL/QJna74sKKtC13i3LSpoWiSYa
+         9C6rTEvR6ltEXS7g4uCpKAG0Uha+xAWrkMqX+xnXI1NppoFLAmVcqEA7o5pBStUPDbOi
+         resQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20260707; t=1796315060; x=1796919860;
+        h=content-type:to:subject:message-id:date:from:sender:mime-version
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to:content-type;
+        bh=BlFoKz5ZDIq8VCBlq/bkJQ7lh3sHMux4BVe/C49NnuQ=;
+        b=xWc8hbj2UY2wj8f/Cicy8JJK5Br2o+AOpJ0XV9P+NbAZvh8f2AvJD4KxPMtKiNJ+Kc
+         mvKykuTDDcWhl2chb0KvcOwn4EPz9PCBLf8nO/ZPuDDMFNpX583J27ERjkhq9gX1NhP8
+         Ds1KUsdOAyhU9GpPg5Tl8yzxV8bbr7qyDwyakfiH1RryK1+0TcxQ5A8eWN27Oe2YiryM
+         Z4ZYOHzFxPKOeLuTDo+hXZ3tqxfdij7xnrL3EAKI93r+LzgyhXpOLYMUfO3PMTHRIcxM
+         MXwXO9rj/CgeoedjIFR6jmkoXv7dzC6RBsHGV8bOcDSWdcZ7rmyf1bSx/sxPM5t7j7pj
+         PJ3w==
+X-Received: by 2002:a05:690e:4009:b0:674:1248:2b87 with SMTP id
+ REDACTED; Thu, 03 Dec 2026
+ 08:24:19 -0800 (PST)
+Received: from 0000000000000 named unknown by gmailapi.google.com with
+ HTTPREST; Thu, 3 Dec 2026 08:24:17 -0800
+MIME-Version: 1.0
+Sender: spoorthi2025@ajimmangalore.ac.in
+From: spoorthi2025@ajimmangalore.ac.in
+Date: Thu, 3 Dec 2026 08:24:17 -0800
+Message-ID: <redacted@example.invalid>
+Subject: Urgent Notice | Private University : ALL SEMESTER STUDENTS KINDLY
+ ENROLL : CORIZO x IIT BOMBAY-Endorsed Training & Internship + (Placement Support)
+To: recipient@example.invalid
+Content-Type: multipart/alternative; boundary="0000000000000747b70661bd319a"
+
